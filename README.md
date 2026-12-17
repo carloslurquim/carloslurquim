@@ -1,4 +1,4 @@
-<p align="center">
+<!--<p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/brand/isotype-dark.svg" width="104">
     <source media="(prefers-color-scheme: light)" srcset="assets/brand/isotype-light.svg" width="104">
@@ -68,4 +68,11 @@ See the [documentation](https://carloslurquim.github.io/template/) for details. 
 
 ## Author
 
-[github.com/carloslurquim](https://github.com/carloslurquim)
+[github.com/carloslurquim](https://github.com/carloslurquim) -->
+
+<div align="center">
+  <img
+    src="https://i.imgur.com/S8fB9ts.png"
+    height="325px"
+    >
+</div>
