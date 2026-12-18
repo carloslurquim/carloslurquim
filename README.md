@@ -2,7 +2,7 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/brand/isotype-dark.svg" width="104">
     <source media="(prefers-color-scheme: light)" srcset="assets/brand/isotype-light.svg" width="104">
-    <img alt="Carlos Lurqui monogram" src="assets/brand/isotype-light.svg" width="104">
+    <img alt="Carlos Lurqui" src="assets/brand/isotype-light.svg" width="104">
   </picture>
 </p>
 
@@ -72,7 +72,7 @@ See the [documentation](https://carloslurquim.github.io/template/) for details. 
 
 <div align="center">
   <img
-    src="https://github.com/user-attachments/assets/da9360d7-fe3e-49d9-9a52-1dc435b1fbb1"
+    src="https://github.com/user-attachments/assets/49619394-c2f0-4b2d-807a-5a15da37e7fd"
     height="325px"
     >
 </div>
