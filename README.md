@@ -72,7 +72,7 @@ See the [documentation](https://carloslurquim.github.io/template/) for details. 
 
 <div align="center">
   <img
-    src="https://github.com/user-attachments/assets/49619394-c2f0-4b2d-807a-5a15da37e7fd"
+    src="https://github.com/user-attachments/assets/b844b66c-df28-4cbe-b90b-bcba926b464c"
     height="325px"
     >
 </div>
