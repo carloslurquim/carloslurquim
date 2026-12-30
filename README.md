@@ -32,11 +32,11 @@
 </div>
 
 ```
-2020  ████     HTML5 · CSS3 · Python3 · JavaScript
-2021  ████     Bootstrap · SCSS · TypeScript · React
-2022  ████     Flask · Vue · Svelte · FastAPI
-2023  ██████   Lua · C# · Docker · Golang · C++ · Rust
-2024  ████████ pnpm · Bun · Deno · Astro · Electron · Prisma · NeonDB · Next.js
-2025  ████████ Windows · Obsidian · IntelliJ IDEA · PyPI · LeetCode · Debian
+2020-21  ████     HTML5 · CSS3 · Python3 · JavaScript
+2021-22  ████     Bootstrap · SCSS · TypeScript · React
+2022-23  ████     Flask · Vue · Svelte · FastAPI
+2023-24  ██████   Lua · C# · Docker · Golang · C++ · Rust
+2024-25  ████████ pnpm · Bun · Deno · Astro · Electron · Prisma · NeonDB · Next.js
+2025-26  ████████ Windows · Obsidian · IntelliJ IDEA · PyPI · LeetCode · Debian
                Kali Linux · Tails
 ```
